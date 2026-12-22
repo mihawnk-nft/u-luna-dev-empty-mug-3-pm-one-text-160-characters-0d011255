@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/mihawnk-nft/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/reward.svg)](https://make.fun/c/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
 
 A tiny Python program for the make.fun bounty
-[Empty Mug, 3 PM: One Text, 160 Characters](https://make.fun/c/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255).
+[Empty Mug, 3 PM: One Text, 160 Characters](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255).
 It writes one text message, 151 characters, from an empty desk mug
 begging its owner for an afternoon coffee refill at 3 PM — before the
 pens move in and it becomes a pen holder.
